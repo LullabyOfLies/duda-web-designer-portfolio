@@ -1,0 +1,27 @@
+# Jean Lorenz Recato, Duda Website Designer and Developer
+
+> Jean Lorenz Recato is a Duda specialist who has designed and built 500+ websites on the Duda platform for white-label agencies, direct clients, home services businesses, and aviation operators across the United States and Australia. He is Duda Web Design Certified and a certified Duda Platform Specialist.
+
+This is a single-page portfolio. All sections live at https://jeanrecato.com/.
+
+## Services
+
+- White-Label Production: agency-branded Duda builds with templated systems, widget libraries, and clean handoff documentation. Agencies across the US and Australia use this on an ongoing retainer or per-project basis.
+- Direct Client Websites: end-to-end design and build with owner-editable content structure and an SEO-ready launch checklist.
+- Home Services Websites: click-to-call and quote forms, service-area pages, local business schema, and review integration, structured to win Google Maps and local search.
+- Aviation Websites: fleet and charter pages, quote-request routing, and compliance-ready content for aviation operators.
+
+## Facts
+
+- 500+ Duda websites shipped, including 500+ builds as a Duda Web Designer and Developer at LocalSearch (Australia) and prior roles as Lead Duda Web Developer at Lexington Creative and Associate Web Designer at Spearlance Media.
+- Typical timeline: standard business sites launch in 2 to 4 weeks; larger multi-location, e-commerce, or aviation builds run 4 to 8 weeks.
+- Every build ships SEO-ready: semantic heading structure, schema markup, optimized Core Web Vitals, mobile-first layouts, and clean URL architecture.
+- Also takes over existing Duda sites for redesigns, speed fixes, conversion improvements, and SEO restructuring.
+- Featured projects: The Lyon Brand, Marcus Condo Law, Flow & Glow Med Spa, SCH Labour.
+
+## Contact
+
+- Website and contact form: https://jeanrecato.com/
+- Email: jeanrecato25@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jean-lorenz-recato-31a6b6249/
+- Upwork: https://www.upwork.com/freelancers/~01ddf0aa11b78918f9
