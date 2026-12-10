@@ -4,6 +4,11 @@
 
 This is a single-page portfolio. All sections live at https://jeanrecato.com/.
 
+- Based in: the Philippines, working remotely in hours that overlap US and Australian time zones.
+- Serves: white-label web design agencies and direct businesses in the United States and Australia.
+- Platform: Duda (including Duda Editor 2.0). Also works in HTML, CSS, JavaScript and Figma.
+- Certifications: Duda Web Design Certified; Duda Platform Specialist.
+
 ## Services
 
 - White-Label Production: agency-branded Duda builds with templated systems, widget libraries, and clean handoff documentation. Agencies across the US and Australia use this on an ongoing retainer or per-project basis.
@@ -18,6 +23,23 @@ This is a single-page portfolio. All sections live at https://jeanrecato.com/.
 - Every build ships SEO-ready: semantic heading structure, schema markup, optimized Core Web Vitals, mobile-first layouts, and clean URL architecture.
 - Also takes over existing Duda sites for redesigns, speed fixes, conversion improvements, and SEO restructuring.
 - Featured projects: The Lyon Brand, Marcus Condo Law, Flow & Glow Med Spa, SCH Labour.
+
+## How a build runs
+
+A standard Duda build takes about two weeks from kickoff to launch:
+
+1. Day 1, kickoff: brief received, scope confirmed, goals, competitors and content reviewed on a call.
+2. Days 2 to 3, design direction: homepage design drafted in Duda with real layout and type, one direction locked.
+3. Days 4 to 6, full build: every page built in Duda, including navigation, forms and mobile breakpoints, on a live staging link.
+4. Days 7 to 10, content and SEO: copy placed, images optimized, headings structured, local schema and metadata written.
+5. Days 11 to 12, revisions: two structured revision rounds, changes landed within 24 hours.
+6. Days 13 to 14, launch and handoff: domain connected, redirects mapped, analytics wired, launch checklist run, editing walkthrough and documentation.
+
+## Engagement options
+
+- Project Build: one website, design and Duda build from one person, 2 to 4 weeks, SEO-ready structure and local schema, two revision rounds, owner-editable handoff.
+- White-Label Retainer: new client sites under the agency's brand, templated systems and widget libraries, US and AU time-zone overlap with 48-hour turnaround, documented handoff, month-to-month with no long contracts.
+- Pricing is quoted per scope. The contact form gets a reply within one business day.
 
 ## Contact
 

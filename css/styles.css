@@ -85,6 +85,8 @@ button { font-family: inherit; }
   color: var(--ink);
 }
 .body { margin: 0; font-size: 17px; line-height: 1.65; color: var(--text-main); }
+/* Contextual in-copy links (internal linking) */
+.body a, .faq-a a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .sub { margin: 18px 0 0; font-size: 15.5px; color: var(--text-soft); }
 
 .btn {
@@ -283,6 +285,9 @@ button { font-family: inherit; }
   position: relative;
 }
 .hero-content { max-width: 920px; width: 100%; position: relative; z-index: 2; }
+/* H1 wraps the eyebrow and the display title so the primary keyword sits inside the H1 without changing the look. */
+.hero-h1 { margin: 0; font-size: inherit; font-weight: inherit; line-height: inherit; }
+.hero-h1 > .eyebrow, .hero-h1 > .hero-title { display: block; }
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
